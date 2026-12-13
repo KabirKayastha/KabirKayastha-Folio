@@ -1,0 +1,202 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    color: $accentBlack;
+    font-family: 'Poppins', sans-serif;
+    font-size: 15px;
+    font-weight: 300;
+    padding-top: 110px;
+
+}
+
+a{
+    text-decoration: none;
+    color: $accentBlack;
+    text-transform: capitalize;
+
+    &:hover{
+        color: $accentRed;
+    }
+}
+
+ul{
+    list-style: none;
+}
+
+
+.container{
+    max-width: 1170px;
+    margin: 0 auto;
+
+    .container{
+        max-width: 80%;
+        margin: 0 auto;
+    }
+}
+
+
+.flex{
+    display: flex;
+    
+    &.flex-justify-center{
+        justify-content: center;
+    }
+    &.flex-space-between{
+        justify-content: space-between;
+    }
+    &.flex-align-center{
+        align-items: center;
+    }
+}
+
+section{
+    margin: 60px 0;
+    position: relative;
+    padding-top: 3rem;
+
+    .section-title{
+        color: $accentBlack;
+        font-size: 1.6rem;
+        font-weight: 600;
+        text-transform: capitalize;
+        margin-bottom: .8rem;
+    }
+
+    .section-title,.section-subtitle{
+        position: relative;
+    }
+    
+    .section-link{
+        color: $primaryColor;
+        position: absolute;
+        right: 0;
+        bottom: 0;
+        font-size: .8rem;
+        font-weight: 400;
+
+        &:hover{
+            color: $accentRed;
+        }
+    }
+}
+
+
+
+.center{
+    text-align: center;
+}
+.text-left{
+    text-align: left;
+}
+
+.icon-container{
+    margin: 0 5px;
+}
+
+
+h1,h2,h3,h4,h5{
+    margin: 0;
+}
+
+
+.button{
+    padding: 15px 75px;
+    background-color: $transparentPrimary;
+    display: inline-block;
+    transition: background-color .1s;
+    margin: 1rem 0;
+    
+    &:hover{
+        background-color: darken($transparentPrimary, $amount: 15);
+        // background-color: red;
+        color: $accentBlack;
+    }
+
+    &.sec-button{
+        background-color: transparent;
+        border: 1px solid transparentize($accentbrowny, $amount: 0.6);
+        color: $accentbrowny;
+
+        &:hover{
+            background-color: transparentize($accentbrowny, $amount: 0.85);
+        }
+    }
+}
+
+.breadcrum{
+    padding-top: .25rem;
+    color: transparentize($accentBlack, $amount: .5);
+
+    a{
+        color: transparentize($accentBlack, $amount: .5);
+        margin: 0 7px 0 2px;
+        text-transform: capitalize;
+        
+        &.active{
+            color: $accentBlack;
+        }
+
+        &:hover{
+            color: $accentRed;
+        }
+    }
+}
+
+@media (max-width: 1200px){
+    body{
+        font-size: 12px;
+    }
+
+    .container{
+        max-width: 100%;
+        padding: 0 30px;
+
+        .container{
+            max-width: 100%;
+        }
+    }
+
+    section{
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 920px){
+    .container{
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 620px){
+    section{
+        padding-top: 0;
+    }
+    section{
+        padding-top: 20px;
+
+        .section-link{
+            position: unset;
+            display: block;
+            margin-top: 10px;   
+        }
+    }
+}
+
+@media (max-width: 450px){
+
+    .container{
+        padding: 0 10px;
+    }
+
+    
+    
+}

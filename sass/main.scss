@@ -1,0 +1,14 @@
+// fonts
+@import url('https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400..700;1,400..700&display=swap');
+
+
+//stylesheets
+@import "./base/variables";
+@import "./base/base";
+
+@import "./modules/nav";
+@import "./modules/footer";
+@import "./modules/landing-page";
+@import "./modules/series-page";
+@import "./modules/bio";
+@import "./modules/contact";

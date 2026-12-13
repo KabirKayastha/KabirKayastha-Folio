@@ -1,0 +1,50 @@
+.nav{
+    padding-top: 100px;
+    width: 250px;
+
+    &.fixed{
+        height: 100%;
+        top: 0;
+    }
+
+    .nav-logo{
+        color: $TextColor;
+
+        h1,h2{
+            font-weight: 400;
+        }   
+
+        h1{
+            font-size: 2rem;
+            margin-bottom: .5rem;
+        }
+
+        h2{
+            font-size: 1rem;
+            margin-bottom: .5rem;
+        }
+
+    }
+
+    .nav-item{
+        margin-top: 3rem;
+        font-size: 18px;
+
+        .nav-list{
+            margin-bottom: .7rem;
+        }
+    }
+
+    .nav-group{
+        margin-bottom: 2.5rem;
+    }
+
+    .nav-link{
+        &.active{
+            color: $PrimaryBlue;
+        }
+    }
+
+    
+
+}

@@ -1,0 +1,32 @@
+.footer{
+    padding: 1.5rem;
+    border-top: 1px solid $darkCrimson;
+    margin-top: 80px;
+    position: relative;
+    bottom: 0;
+
+    .footer-logo{
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+    
+    .footer-copyright{
+        font-size: 14px;
+    }
+
+    .footer-socials{
+        .icon-container{
+            margin-left: .5rem;
+        }
+
+    }
+
+    .icon-link{
+        color: $darkCrimson;
+
+        &:hover svg path{
+            stroke: $PrimaryBlue;
+        }
+    }
+}
